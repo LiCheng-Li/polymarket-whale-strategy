@@ -1,0 +1,29 @@
+{
+  "initial_capital": 10000.0,
+  "final_equity": 10895.29664949097,
+  "total_pnl": 895.2966494909706,
+  "total_pnl_pct": 8.952966494909706,
+  "sharpe_ratio": 7.88304729752324,
+  "max_drawdown_pct": -3.8415757660192176,
+  "total_trades": 64,
+  "winning_trades": 39,
+  "losing_trades": 25,
+  "win_rate": 60.9375,
+  "avg_trade_pnl": 13.989010148296437,
+  "avg_hold_hours": 50.53125,
+  "profit_factor": 2.8106065016690875,
+  "exit_reasons": {
+    "NEAR_SETTLED": 50,
+    "SETTLED": 9,
+    "TIME_EXIT": 5
+  },
+  "category_breakdown": {
+    "social_media": 18,
+    "esports_lol": 5,
+    "crypto": 19,
+    "sports_nfl": 8,
+    "other": 10,
+    "esports_cs": 1,
+    "sports_football": 3
+  }
+}
